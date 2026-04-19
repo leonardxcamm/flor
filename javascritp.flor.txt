@@ -1,0 +1,14 @@
+const colores = ["white", "yellow", "blue", "red"];
+let index = 0;
+
+function cambiarColor() {
+  const petalos = document.querySelectorAll(".petalo");
+
+  petalos.forEach(p => {
+    p.style.backgroundColor = colores[index];
+  });
+
+  index = (index + 1) % colores.length;
+}
+
+setInterval(cambiarColor, 5000);
